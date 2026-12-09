@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F1B33"/>
+      <stop offset="100%" stop-color="#1E3A8A"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+  <circle cx="650" cy="110" r="140" fill="#F97316" fill-opacity="0.16"/>
+  <circle cx="150" cy="360" r="160" fill="#3B82F6" fill-opacity="0.18"/>
+  <rect x="64" y="64" width="160" height="36" rx="18" fill="#FFFFFF" fill-opacity="0.12"/>
+  <text x="144" y="87" text-anchor="middle" fill="#F8FAFC" font-family="system-ui, sans-serif" font-size="16" font-weight="700">LombokHype</text>
+  <text x="64" y="230" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="40" font-weight="800">Event Komunitas</text>
+  <text x="64" y="278" fill="#CBD5E1" font-family="system-ui, sans-serif" font-size="22">Publikasi &amp; Pendaftaran Gratis</text>
+</svg>

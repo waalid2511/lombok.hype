@@ -1,0 +1,11 @@
+/node_modules
+/vendor
+/tests
+/.env
+/.env.backup
+/.phpunit.result.cache
+/storage/logs/*
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+/database/database.sqlite

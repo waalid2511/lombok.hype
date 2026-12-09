@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="run" x1="0" y1="0" x2="800" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#064E3B"/>
+      <stop offset="100%" stop-color="#0F766E"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#run)"/>
+  <circle cx="650" cy="340" r="180" fill="#34D399" fill-opacity="0.18"/>
+  <circle cx="140" cy="80" r="120" fill="#FBBF24" fill-opacity="0.14"/>
+  <rect x="56" y="54" width="136" height="36" rx="18" fill="#10B981"/>
+  <text x="124" y="77" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="15" font-weight="700">OLAHRAGA 5K</text>
+  <text x="56" y="185" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="44" font-weight="800">Lombok Night Run 5K</text>
+  <text x="56" y="236" fill="#A7F3D0" font-family="system-ui, sans-serif" font-size="26" font-weight="600">Lari Santai Komunitas Pelari Mataram</text>
+  <text x="56" y="300" fill="#ECFDF5" font-family="system-ui, sans-serif" font-size="21">Terbuka untuk Umum • Medali Finisher</text>
+</svg>
